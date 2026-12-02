@@ -5,15 +5,20 @@
   "themes": {
     "theme": {
       "colors": {
-        "accent": "#0062BA",
-        "brand1": "#0D7A5F",
-        "brand2": "#5B3FA0",
+        "default": "#28536b",
+        "gp": "#082b8b",
+        "adressa": "#005379",
         "neutral": "#24272B",
         "info": "#0A71C0",
         "success": "#068718",
         "warning": "#EA9B1B",
         "danger": "#C01B1B",
-        "testing": "#a91076"
+        "fvn": "#0071d5",
+        "stampen-blue": "#0a324b",
+        "stampen-green": "#024b3a",
+        "aesby": "#fff616",
+        "agderposten": "#1779be",
+        "av-avis": "#ee2e25"
       }
     }
   }

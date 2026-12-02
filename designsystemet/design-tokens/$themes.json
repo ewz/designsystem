@@ -100,26 +100,26 @@
     "group": "Semantic"
   },
   {
-    "id": "50f8438e2eea35c78499ec80a31e3dc3ee65a3ea",
-    "name": "accent",
+    "id": "7505d64a54e061b7acd54ccd58b49dc43500b635",
+    "name": "default",
     "selectedTokenSets": {
-      "semantic/color/accent": "enabled"
+      "semantic/color/default": "enabled"
     },
     "group": "Color"
   },
   {
-    "id": "8a351e1bb79110ad4ea1c7eaa9949439ae7f07f6",
-    "name": "brand1",
+    "id": "4af17906b199ba689db52bad5e7b10c159afccf9",
+    "name": "gp",
     "selectedTokenSets": {
-      "semantic/color/brand1": "enabled"
+      "semantic/color/gp": "enabled"
     },
     "group": "Color"
   },
   {
-    "id": "0097f745bc0669d9eca6f59ae5dc4082f3ce0540",
-    "name": "brand2",
+    "id": "7a8ecfccba7a149277b75d330e1883fbdf56c311",
+    "name": "adressa",
     "selectedTokenSets": {
-      "semantic/color/brand2": "enabled"
+      "semantic/color/adressa": "enabled"
     },
     "group": "Color"
   },
@@ -132,10 +132,50 @@
     "group": "Color"
   },
   {
-    "id": "dc724af18fbdd4e59189f5fe768a5f8311527050",
-    "name": "testing",
+    "id": "d3a5b1036c927afca58a543452d5dbd60fd21557",
+    "name": "fvn",
     "selectedTokenSets": {
-      "semantic/color/testing": "enabled"
+      "semantic/color/fvn": "enabled"
+    },
+    "group": "Color"
+  },
+  {
+    "id": "09243c3511e92b6901f3ced24b1d6f9a7d0f6c4c",
+    "name": "stampen-blue",
+    "selectedTokenSets": {
+      "semantic/color/stampen-blue": "enabled"
+    },
+    "group": "Color"
+  },
+  {
+    "id": "4fb23a4c3e5f9e30c5f64dc9960836432f5195bf",
+    "name": "stampen-green",
+    "selectedTokenSets": {
+      "semantic/color/stampen-green": "enabled"
+    },
+    "group": "Color"
+  },
+  {
+    "id": "2349846d68e5316435863f9cc3936102a85a3704",
+    "name": "aesby",
+    "selectedTokenSets": {
+      "semantic/color/aesby": "enabled"
+    },
+    "group": "Color"
+  },
+  {
+    "id": "4b50debc6d88554e785bb68dcbd864a39016ec06",
+    "name": "agderposten",
+    "selectedTokenSets": {
+      "semantic/color/agderposten": "enabled"
+    },
+    "group": "Color"
+  },
+  {
+    "id": "226ead84ddc29d6fb431c15ea44559e6186d5f84",
+    "name": "av-avis",
+    "selectedTokenSets": {
+      "semantic/color/av-avis": "enabled"
     },
     "group": "Color"
   },
