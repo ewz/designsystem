@@ -1,0 +1,66 @@
+{
+  "background-default": {
+    "$type": "color",
+    "$value": "{color.avisa-st.background-default}"
+  },
+  "background-tinted": {
+    "$type": "color",
+    "$value": "{color.avisa-st.background-tinted}"
+  },
+  "surface-default": {
+    "$type": "color",
+    "$value": "{color.avisa-st.surface-default}"
+  },
+  "surface-tinted": {
+    "$type": "color",
+    "$value": "{color.avisa-st.surface-tinted}"
+  },
+  "surface-hover": {
+    "$type": "color",
+    "$value": "{color.avisa-st.surface-hover}"
+  },
+  "surface-active": {
+    "$type": "color",
+    "$value": "{color.avisa-st.surface-active}"
+  },
+  "border-subtle": {
+    "$type": "color",
+    "$value": "{color.avisa-st.border-subtle}"
+  },
+  "border-default": {
+    "$type": "color",
+    "$value": "{color.avisa-st.border-default}"
+  },
+  "border-strong": {
+    "$type": "color",
+    "$value": "{color.avisa-st.border-strong}"
+  },
+  "text-subtle": {
+    "$type": "color",
+    "$value": "{color.avisa-st.text-subtle}"
+  },
+  "text-default": {
+    "$type": "color",
+    "$value": "{color.avisa-st.text-default}"
+  },
+  "base-default": {
+    "$type": "color",
+    "$value": "{color.avisa-st.base-default}"
+  },
+  "base-hover": {
+    "$type": "color",
+    "$value": "{color.avisa-st.base-hover}"
+  },
+  "base-active": {
+    "$type": "color",
+    "$value": "{color.avisa-st.base-active}"
+  },
+  "base-contrast-subtle": {
+    "$type": "color",
+    "$value": "{color.avisa-st.base-contrast-subtle}"
+  },
+  "base-contrast-default": {
+    "$type": "color",
+    "$value": "{color.avisa-st.base-contrast-default}"
+  }
+}

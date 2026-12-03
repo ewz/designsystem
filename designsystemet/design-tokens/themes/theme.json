@@ -594,6 +594,138 @@
         "$value": "{theme.agderposten.16}"
       }
     },
+    "altaposten": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.altaposten.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.altaposten.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.altaposten.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.altaposten.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.altaposten.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.altaposten.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.altaposten.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.altaposten.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.altaposten.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.altaposten.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.altaposten.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.altaposten.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.altaposten.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.altaposten.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.altaposten.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.altaposten.16}"
+      }
+    },
+    "andalsnes-avis": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.andalsnes-avis.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.andalsnes-avis.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.andalsnes-avis.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.andalsnes-avis.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.andalsnes-avis.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.andalsnes-avis.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.andalsnes-avis.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.andalsnes-avis.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.andalsnes-avis.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.andalsnes-avis.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.andalsnes-avis.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.andalsnes-avis.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.andalsnes-avis.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.andalsnes-avis.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.andalsnes-avis.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.andalsnes-avis.16}"
+      }
+    },
     "av-avis": {
       "1": {
         "$type": "color",
@@ -658,6 +790,2976 @@
       "16": {
         "$type": "color",
         "$value": "{theme.av-avis.16}"
+      }
+    },
+    "avisa-st": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.avisa-st.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.avisa-st.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.avisa-st.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.avisa-st.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.avisa-st.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.avisa-st.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.avisa-st.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.avisa-st.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.avisa-st.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.avisa-st.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.avisa-st.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.avisa-st.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.avisa-st.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.avisa-st.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.avisa-st.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.avisa-st.16}"
+      }
+    },
+    "avisafroya": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.avisafroya.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.avisafroya.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.avisafroya.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.avisafroya.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.avisafroya.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.avisafroya.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.avisafroya.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.avisafroya.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.avisafroya.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.avisafroya.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.avisafroya.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.avisafroya.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.avisafroya.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.avisafroya.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.avisafroya.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.avisafroya.16}"
+      }
+    },
+    "banett": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.banett.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.banett.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.banett.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.banett.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.banett.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.banett.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.banett.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.banett.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.banett.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.banett.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.banett.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.banett.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.banett.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.banett.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.banett.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.banett.16}"
+      }
+    },
+    "bilglede": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.bilglede.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.bilglede.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.bilglede.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.bilglede.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.bilglede.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.bilglede.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.bilglede.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.bilglede.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.bilglede.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.bilglede.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.bilglede.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.bilglede.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.bilglede.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.bilglede.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.bilglede.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.bilglede.16}"
+      }
+    },
+    "bladet": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.bladet.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.bladet.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.bladet.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.bladet.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.bladet.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.bladet.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.bladet.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.bladet.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.bladet.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.bladet.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.bladet.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.bladet.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.bladet.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.bladet.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.bladet.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.bladet.16}"
+      }
+    },
+    "bomlo-nytt": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.bomlo-nytt.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.bomlo-nytt.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.bomlo-nytt.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.bomlo-nytt.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.bomlo-nytt.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.bomlo-nytt.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.bomlo-nytt.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.bomlo-nytt.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.bomlo-nytt.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.bomlo-nytt.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.bomlo-nytt.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.bomlo-nytt.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.bomlo-nytt.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.bomlo-nytt.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.bomlo-nytt.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.bomlo-nytt.16}"
+      }
+    },
+    "bygdanytt": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.bygdanytt.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.bygdanytt.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.bygdanytt.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.bygdanytt.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.bygdanytt.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.bygdanytt.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.bygdanytt.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.bygdanytt.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.bygdanytt.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.bygdanytt.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.bygdanytt.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.bygdanytt.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.bygdanytt.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.bygdanytt.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.bygdanytt.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.bygdanytt.16}"
+      }
+    },
+    "dolen": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.dolen.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.dolen.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.dolen.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.dolen.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.dolen.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.dolen.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.dolen.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.dolen.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.dolen.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.dolen.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.dolen.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.dolen.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.dolen.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.dolen.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.dolen.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.dolen.16}"
+      }
+    },
+    "driva": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.driva.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.driva.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.driva.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.driva.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.driva.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.driva.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.driva.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.driva.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.driva.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.driva.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.driva.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.driva.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.driva.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.driva.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.driva.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.driva.16}"
+      }
+    },
+    "fitjarposten": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.fitjarposten.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.fitjarposten.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.fitjarposten.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.fitjarposten.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.fitjarposten.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.fitjarposten.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.fitjarposten.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.fitjarposten.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.fitjarposten.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.fitjarposten.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.fitjarposten.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.fitjarposten.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.fitjarposten.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.fitjarposten.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.fitjarposten.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.fitjarposten.16}"
+      }
+    },
+    "fjordabladet": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.fjordabladet.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.fjordabladet.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.fjordabladet.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.fjordabladet.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.fjordabladet.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.fjordabladet.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.fjordabladet.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.fjordabladet.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.fjordabladet.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.fjordabladet.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.fjordabladet.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.fjordabladet.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.fjordabladet.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.fjordabladet.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.fjordabladet.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.fjordabladet.16}"
+      }
+    },
+    "fjordingen": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.fjordingen.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.fjordingen.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.fjordingen.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.fjordingen.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.fjordingen.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.fjordingen.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.fjordingen.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.fjordingen.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.fjordingen.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.fjordingen.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.fjordingen.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.fjordingen.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.fjordingen.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.fjordingen.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.fjordingen.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.fjordingen.16}"
+      }
+    },
+    "fjt": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.fjt.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.fjt.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.fjt.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.fjt.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.fjt.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.fjt.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.fjt.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.fjt.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.fjt.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.fjt.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.fjt.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.fjt.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.fjt.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.fjt.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.fjt.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.fjt.16}"
+      }
+    },
+    "fjuken": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.fjuken.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.fjuken.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.fjuken.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.fjuken.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.fjuken.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.fjuken.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.fjuken.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.fjuken.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.fjuken.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.fjuken.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.fjuken.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.fjuken.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.fjuken.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.fjuken.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.fjuken.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.fjuken.16}"
+      }
+    },
+    "folkebladet": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.folkebladet.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.folkebladet.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.folkebladet.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.folkebladet.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.folkebladet.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.folkebladet.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.folkebladet.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.folkebladet.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.folkebladet.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.folkebladet.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.folkebladet.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.folkebladet.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.folkebladet.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.folkebladet.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.folkebladet.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.folkebladet.16}"
+      }
+    },
+    "fosna-folket": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.fosna-folket.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.fosna-folket.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.fosna-folket.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.fosna-folket.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.fosna-folket.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.fosna-folket.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.fosna-folket.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.fosna-folket.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.fosna-folket.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.fosna-folket.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.fosna-folket.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.fosna-folket.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.fosna-folket.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.fosna-folket.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.fosna-folket.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.fosna-folket.16}"
+      }
+    },
+    "framtidinord": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.framtidinord.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.framtidinord.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.framtidinord.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.framtidinord.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.framtidinord.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.framtidinord.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.framtidinord.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.framtidinord.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.framtidinord.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.framtidinord.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.framtidinord.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.framtidinord.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.framtidinord.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.framtidinord.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.framtidinord.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.framtidinord.16}"
+      }
+    },
+    "gat": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.gat.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.gat.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.gat.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.gat.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.gat.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.gat.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.gat.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.gat.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.gat.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.gat.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.gat.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.gat.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.gat.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.gat.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.gat.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.gat.16}"
+      }
+    },
+    "gauldalsposten": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.gauldalsposten.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.gauldalsposten.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.gauldalsposten.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.gauldalsposten.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.gauldalsposten.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.gauldalsposten.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.gauldalsposten.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.gauldalsposten.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.gauldalsposten.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.gauldalsposten.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.gauldalsposten.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.gauldalsposten.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.gauldalsposten.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.gauldalsposten.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.gauldalsposten.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.gauldalsposten.16}"
+      }
+    },
+    "hallingdolen": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.hallingdolen.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.hallingdolen.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.hallingdolen.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.hallingdolen.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.hallingdolen.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.hallingdolen.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.hallingdolen.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.hallingdolen.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.hallingdolen.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.hallingdolen.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.hallingdolen.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.hallingdolen.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.hallingdolen.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.hallingdolen.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.hallingdolen.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.hallingdolen.16}"
+      }
+    },
+    "hitra-froya": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.hitra-froya.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.hitra-froya.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.hitra-froya.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.hitra-froya.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.hitra-froya.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.hitra-froya.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.hitra-froya.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.hitra-froya.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.hitra-froya.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.hitra-froya.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.hitra-froya.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.hitra-froya.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.hitra-froya.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.hitra-froya.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.hitra-froya.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.hitra-froya.16}"
+      }
+    },
+    "ht": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.ht.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.ht.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.ht.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.ht.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.ht.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.ht.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.ht.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.ht.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.ht.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.ht.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.ht.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.ht.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.ht.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.ht.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.ht.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.ht.16}"
+      }
+    },
+    "innherred": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.innherred.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.innherred.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.innherred.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.innherred.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.innherred.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.innherred.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.innherred.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.innherred.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.innherred.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.innherred.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.innherred.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.innherred.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.innherred.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.innherred.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.innherred.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.innherred.16}"
+      }
+    },
+    "itromso": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.itromso.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.itromso.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.itromso.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.itromso.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.itromso.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.itromso.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.itromso.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.itromso.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.itromso.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.itromso.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.itromso.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.itromso.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.itromso.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.itromso.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.itromso.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.itromso.16}"
+      }
+    },
+    "klebuposten": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.klebuposten.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.klebuposten.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.klebuposten.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.klebuposten.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.klebuposten.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.klebuposten.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.klebuposten.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.klebuposten.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.klebuposten.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.klebuposten.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.klebuposten.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.klebuposten.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.klebuposten.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.klebuposten.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.klebuposten.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.klebuposten.16}"
+      }
+    },
+    "kulingen": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.kulingen.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.kulingen.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.kulingen.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.kulingen.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.kulingen.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.kulingen.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.kulingen.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.kulingen.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.kulingen.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.kulingen.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.kulingen.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.kulingen.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.kulingen.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.kulingen.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.kulingen.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.kulingen.16}"
+      }
+    },
+    "kystogfjord": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.kystogfjord.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.kystogfjord.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.kystogfjord.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.kystogfjord.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.kystogfjord.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.kystogfjord.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.kystogfjord.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.kystogfjord.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.kystogfjord.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.kystogfjord.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.kystogfjord.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.kystogfjord.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.kystogfjord.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.kystogfjord.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.kystogfjord.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.kystogfjord.16}"
+      }
+    },
+    "l-a": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.l-a.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.l-a.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.l-a.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.l-a.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.l-a.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.l-a.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.l-a.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.l-a.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.l-a.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.l-a.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.l-a.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.l-a.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.l-a.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.l-a.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.l-a.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.l-a.16}"
+      }
+    },
+    "lister24": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.lister24.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.lister24.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.lister24.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.lister24.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.lister24.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.lister24.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.lister24.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.lister24.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.lister24.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.lister24.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.lister24.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.lister24.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.lister24.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.lister24.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.lister24.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.lister24.16}"
+      }
+    },
+    "lp": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.lp.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.lp.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.lp.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.lp.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.lp.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.lp.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.lp.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.lp.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.lp.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.lp.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.lp.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.lp.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.lp.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.lp.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.lp.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.lp.16}"
+      }
+    },
+    "marsteinen": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.marsteinen.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.marsteinen.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.marsteinen.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.marsteinen.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.marsteinen.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.marsteinen.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.marsteinen.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.marsteinen.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.marsteinen.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.marsteinen.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.marsteinen.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.marsteinen.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.marsteinen.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.marsteinen.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.marsteinen.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.marsteinen.16}"
+      }
+    },
+    "mn24": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.mn24.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.mn24.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.mn24.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.mn24.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.mn24.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.mn24.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.mn24.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.mn24.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.mn24.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.mn24.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.mn24.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.mn24.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.mn24.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.mn24.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.mn24.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.mn24.16}"
+      }
+    },
+    "morenytt": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.morenytt.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.morenytt.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.morenytt.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.morenytt.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.morenytt.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.morenytt.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.morenytt.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.morenytt.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.morenytt.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.morenytt.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.morenytt.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.morenytt.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.morenytt.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.morenytt.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.morenytt.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.morenytt.16}"
+      }
+    },
+    "nearadio": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.nearadio.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.nearadio.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.nearadio.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.nearadio.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.nearadio.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.nearadio.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.nearadio.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.nearadio.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.nearadio.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.nearadio.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.nearadio.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.nearadio.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.nearadio.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.nearadio.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.nearadio.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.nearadio.16}"
+      }
+    },
+    "nyss": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.nyss.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.nyss.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.nyss.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.nyss.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.nyss.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.nyss.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.nyss.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.nyss.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.nyss.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.nyss.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.nyss.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.nyss.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.nyss.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.nyss.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.nyss.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.nyss.16}"
+      }
+    },
+    "opp": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.opp.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.opp.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.opp.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.opp.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.opp.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.opp.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.opp.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.opp.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.opp.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.opp.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.opp.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.opp.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.opp.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.opp.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.opp.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.opp.16}"
+      }
+    },
+    "oyposten": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.oyposten.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.oyposten.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.oyposten.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.oyposten.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.oyposten.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.oyposten.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.oyposten.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.oyposten.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.oyposten.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.oyposten.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.oyposten.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.oyposten.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.oyposten.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.oyposten.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.oyposten.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.oyposten.16}"
+      }
+    },
+    "porten": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.porten.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.porten.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.porten.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.porten.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.porten.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.porten.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.porten.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.porten.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.porten.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.porten.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.porten.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.porten.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.porten.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.porten.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.porten.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.porten.16}"
+      }
+    },
+    "randaberg24": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.randaberg24.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.randaberg24.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.randaberg24.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.randaberg24.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.randaberg24.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.randaberg24.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.randaberg24.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.randaberg24.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.randaberg24.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.randaberg24.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.randaberg24.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.randaberg24.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.randaberg24.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.randaberg24.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.randaberg24.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.randaberg24.16}"
+      }
+    },
+    "rbnett": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.rbnett.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.rbnett.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.rbnett.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.rbnett.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.rbnett.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.rbnett.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.rbnett.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.rbnett.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.rbnett.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.rbnett.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.rbnett.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.rbnett.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.rbnett.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.rbnett.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.rbnett.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.rbnett.16}"
+      }
+    },
+    "s-n": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.s-n.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.s-n.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.s-n.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.s-n.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.s-n.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.s-n.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.s-n.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.s-n.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.s-n.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.s-n.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.s-n.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.s-n.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.s-n.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.s-n.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.s-n.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.s-n.16}"
+      }
+    },
+    "setesdolen": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.setesdolen.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.setesdolen.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.setesdolen.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.setesdolen.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.setesdolen.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.setesdolen.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.setesdolen.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.setesdolen.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.setesdolen.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.setesdolen.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.setesdolen.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.setesdolen.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.setesdolen.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.setesdolen.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.setesdolen.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.setesdolen.16}"
+      }
+    },
+    "smp": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.smp.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.smp.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.smp.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.smp.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.smp.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.smp.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.smp.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.smp.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.smp.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.smp.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.smp.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.smp.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.smp.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.smp.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.smp.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.smp.16}"
+      }
+    },
+    "steinkjer24": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.steinkjer24.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.steinkjer24.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.steinkjer24.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.steinkjer24.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.steinkjer24.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.steinkjer24.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.steinkjer24.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.steinkjer24.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.steinkjer24.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.steinkjer24.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.steinkjer24.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.steinkjer24.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.steinkjer24.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.steinkjer24.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.steinkjer24.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.steinkjer24.16}"
+      }
+    },
+    "stord24": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.stord24.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.stord24.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.stord24.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.stord24.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.stord24.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.stord24.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.stord24.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.stord24.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.stord24.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.stord24.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.stord24.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.stord24.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.stord24.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.stord24.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.stord24.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.stord24.16}"
       }
     },
     "info": {
