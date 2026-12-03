@@ -105,23 +105,7 @@
     "selectedTokenSets": {
       "semantic/color/default": "enabled"
     },
-    "group": "Color"
-  },
-  {
-    "id": "4af17906b199ba689db52bad5e7b10c159afccf9",
-    "name": "gp",
-    "selectedTokenSets": {
-      "semantic/color/gp": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "7a8ecfccba7a149277b75d330e1883fbdf56c311",
-    "name": "adressa",
-    "selectedTokenSets": {
-      "semantic/color/adressa": "enabled"
-    },
-    "group": "Color"
+    "group": "Color 1"
   },
   {
     "id": "e7fb41a6a0544d8a8aa178232034311f9d725555",
@@ -129,431 +113,7 @@
     "selectedTokenSets": {
       "semantic/color/neutral": "enabled"
     },
-    "group": "Color"
-  },
-  {
-    "id": "d3a5b1036c927afca58a543452d5dbd60fd21557",
-    "name": "fvn",
-    "selectedTokenSets": {
-      "semantic/color/fvn": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "09243c3511e92b6901f3ced24b1d6f9a7d0f6c4c",
-    "name": "stampen-blue",
-    "selectedTokenSets": {
-      "semantic/color/stampen-blue": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "4fb23a4c3e5f9e30c5f64dc9960836432f5195bf",
-    "name": "stampen-green",
-    "selectedTokenSets": {
-      "semantic/color/stampen-green": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "2349846d68e5316435863f9cc3936102a85a3704",
-    "name": "aesby",
-    "selectedTokenSets": {
-      "semantic/color/aesby": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "4b50debc6d88554e785bb68dcbd864a39016ec06",
-    "name": "agderposten",
-    "selectedTokenSets": {
-      "semantic/color/agderposten": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "106b785218bf054077ac0ebbe44d259d815b480c",
-    "name": "altaposten",
-    "selectedTokenSets": {
-      "semantic/color/altaposten": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "35a1a964eb84ccf24b81ba77fa52b401bc65f02c",
-    "name": "andalsnes-avis",
-    "selectedTokenSets": {
-      "semantic/color/andalsnes-avis": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "226ead84ddc29d6fb431c15ea44559e6186d5f84",
-    "name": "av-avis",
-    "selectedTokenSets": {
-      "semantic/color/av-avis": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "ad1261bea2b753e2d3ddc00bd087eae4165c0312",
-    "name": "avisa-st",
-    "selectedTokenSets": {
-      "semantic/color/avisa-st": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "fa1760daf5474fbf13b0364cfd81fc61f793f0bb",
-    "name": "avisafroya",
-    "selectedTokenSets": {
-      "semantic/color/avisafroya": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "656f0f6a1b0ac7adc3ad5f244d1a2540e4c6849d",
-    "name": "banett",
-    "selectedTokenSets": {
-      "semantic/color/banett": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "d6bd2199fae0abdb0a68e7993b317abc2d97f6cf",
-    "name": "bilglede",
-    "selectedTokenSets": {
-      "semantic/color/bilglede": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "d4fd28fae1dd1cca9a1a6137b8963603f1cf9bf3",
-    "name": "bladet",
-    "selectedTokenSets": {
-      "semantic/color/bladet": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "3dce5d265c217182fc98414261fb238094ca5dad",
-    "name": "bomlo-nytt",
-    "selectedTokenSets": {
-      "semantic/color/bomlo-nytt": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "678118550503ced68c2d513c6932d562ed99eb56",
-    "name": "bygdanytt",
-    "selectedTokenSets": {
-      "semantic/color/bygdanytt": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "0be582a56f0c69547b98d03fe6bea64a9fba4a19",
-    "name": "dolen",
-    "selectedTokenSets": {
-      "semantic/color/dolen": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "e7e374da5b7972fbf183b5b0f745a7287cadaa6e",
-    "name": "driva",
-    "selectedTokenSets": {
-      "semantic/color/driva": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "a0f5f8ca94d40ffe343a825c16c3c2176c98f151",
-    "name": "fitjarposten",
-    "selectedTokenSets": {
-      "semantic/color/fitjarposten": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "17ee7def8d4c58c6d3be56b29271dd1dd1d83b9a",
-    "name": "fjordabladet",
-    "selectedTokenSets": {
-      "semantic/color/fjordabladet": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "eafcc4fc6213988103ed8bb82b1f0ffdb0a1636f",
-    "name": "fjordingen",
-    "selectedTokenSets": {
-      "semantic/color/fjordingen": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "5e9f2d6aee871063b1840c1df5b50ba229a2ebba",
-    "name": "fjt",
-    "selectedTokenSets": {
-      "semantic/color/fjt": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "2da416f222d8cee22d043bd1948c0a766bcec96f",
-    "name": "fjuken",
-    "selectedTokenSets": {
-      "semantic/color/fjuken": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "2fdb5d6ca74c1727f549e69ce756f19f4c883647",
-    "name": "folkebladet",
-    "selectedTokenSets": {
-      "semantic/color/folkebladet": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "1ae3298c905ff759e0b7530abb358b88251f61d7",
-    "name": "fosna-folket",
-    "selectedTokenSets": {
-      "semantic/color/fosna-folket": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "60c4dce19523166406120a736dee6a0c7f7d02fd",
-    "name": "framtidinord",
-    "selectedTokenSets": {
-      "semantic/color/framtidinord": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "37079a902268c42ef7776ee12042d364de7b11bb",
-    "name": "gat",
-    "selectedTokenSets": {
-      "semantic/color/gat": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "770ea46095d5d7933abefb847f153aef95c2c133",
-    "name": "gauldalsposten",
-    "selectedTokenSets": {
-      "semantic/color/gauldalsposten": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "cabaed1fc2c08f03134eb50f99f0d695298e2061",
-    "name": "hallingdolen",
-    "selectedTokenSets": {
-      "semantic/color/hallingdolen": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "8d047f66b4e0359baf3d23a9e3afcb5b6c56aaf9",
-    "name": "hitra-froya",
-    "selectedTokenSets": {
-      "semantic/color/hitra-froya": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "80f6b1db5d2c25e15a77836728a708218a092cbc",
-    "name": "ht",
-    "selectedTokenSets": {
-      "semantic/color/ht": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "603172e0ccb79adfa8439563906a0db4cae5850d",
-    "name": "innherred",
-    "selectedTokenSets": {
-      "semantic/color/innherred": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "95c4ee0bf97915123d71b0ea639d47d966d10411",
-    "name": "itromso",
-    "selectedTokenSets": {
-      "semantic/color/itromso": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "e18685300fd18d7dade4dc7a5a8c21cf17567eaf",
-    "name": "klebuposten",
-    "selectedTokenSets": {
-      "semantic/color/klebuposten": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "07e94f90e2ac4a8e7b20998c72aeba0ed3a3de0f",
-    "name": "kulingen",
-    "selectedTokenSets": {
-      "semantic/color/kulingen": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "0a1c1fca0f8be78904676148504e28c6d0e8dbc6",
-    "name": "kystogfjord",
-    "selectedTokenSets": {
-      "semantic/color/kystogfjord": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "4db61a5b6d32bdd686a651dcb091bd10c6d98196",
-    "name": "l-a",
-    "selectedTokenSets": {
-      "semantic/color/l-a": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "a65d182df8321825ba826fd1534a06b1a416ed1b",
-    "name": "lister24",
-    "selectedTokenSets": {
-      "semantic/color/lister24": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "d44294dabb5559d834f8f8d1c5d4fd75c165770e",
-    "name": "lp",
-    "selectedTokenSets": {
-      "semantic/color/lp": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "6a5eb6e7034290a9e656ca255debf7e0bbf5e7c6",
-    "name": "marsteinen",
-    "selectedTokenSets": {
-      "semantic/color/marsteinen": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "c86cec93f097c637d06f0b13b2707ac9a88b03a6",
-    "name": "mn24",
-    "selectedTokenSets": {
-      "semantic/color/mn24": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "6d9d89a9d90d2567920847d157dcd18def95826b",
-    "name": "morenytt",
-    "selectedTokenSets": {
-      "semantic/color/morenytt": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "edd6c89d6770ab002ab678df74d450aadfe2ad71",
-    "name": "nearadio",
-    "selectedTokenSets": {
-      "semantic/color/nearadio": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "fc78fdb3f5cf78a64abcdebe3b1b4dc9c5dc93fd",
-    "name": "nyss",
-    "selectedTokenSets": {
-      "semantic/color/nyss": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "07cb90d4b35ca058833c36826564cce4c2560a7f",
-    "name": "opp",
-    "selectedTokenSets": {
-      "semantic/color/opp": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "8b9109fc9f7364be5b33150d603356544f3c4e62",
-    "name": "oyposten",
-    "selectedTokenSets": {
-      "semantic/color/oyposten": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "eabc8cfb6adb2da2413c1b82e6788c4008682e9f",
-    "name": "porten",
-    "selectedTokenSets": {
-      "semantic/color/porten": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "1d3907c75c1383d275a07473d96c39b3199b5ef8",
-    "name": "randaberg24",
-    "selectedTokenSets": {
-      "semantic/color/randaberg24": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "c7a3b4f4f4df3bdad228ff09e0234966c24b593c",
-    "name": "rbnett",
-    "selectedTokenSets": {
-      "semantic/color/rbnett": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "a1551f6e47c8fffc5db7d24f9c789e8b30af007e",
-    "name": "s-n",
-    "selectedTokenSets": {
-      "semantic/color/s-n": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "42e1df4b2e52f44fa38a26c81aa3236d88b1284c",
-    "name": "setesdolen",
-    "selectedTokenSets": {
-      "semantic/color/setesdolen": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "fb71731dfe0ec970d3964518e40a1e1fd11f20ee",
-    "name": "smp",
-    "selectedTokenSets": {
-      "semantic/color/smp": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "0748d6f82f6604e73aae460a902f770de99ad637",
-    "name": "steinkjer24",
-    "selectedTokenSets": {
-      "semantic/color/steinkjer24": "enabled"
-    },
-    "group": "Color"
-  },
-  {
-    "id": "0a38aeefc7c3b8f70e4375fafdf91609c579c738",
-    "name": "stord24",
-    "selectedTokenSets": {
-      "semantic/color/stord24": "enabled"
-    },
-    "group": "Color"
+    "group": "Color 1"
   },
   {
     "id": "59bd0a3ff43b32849b319e645d4798d8a5d1e889",
@@ -561,7 +121,7 @@
     "selectedTokenSets": {
       "semantic/color/info": "enabled"
     },
-    "group": "Color"
+    "group": "Color 1"
   },
   {
     "id": "53a5687cb26dc41f2ab4033e97e13adefd3740d6",
@@ -569,7 +129,7 @@
     "selectedTokenSets": {
       "semantic/color/success": "enabled"
     },
-    "group": "Color"
+    "group": "Color 1"
   },
   {
     "id": "383fd7bf84aa027bdc40159c5d7c5805664a8eb2",
@@ -577,7 +137,7 @@
     "selectedTokenSets": {
       "semantic/color/warning": "enabled"
     },
-    "group": "Color"
+    "group": "Color 1"
   },
   {
     "id": "222b3e11200d82d61f1b89533e59175f71d23972",
@@ -585,6 +145,446 @@
     "selectedTokenSets": {
       "semantic/color/danger": "enabled"
     },
-    "group": "Color"
+    "group": "Color 1"
+  },
+  {
+    "id": "7a8ecfccba7a149277b75d330e1883fbdf56c311",
+    "name": "adressa",
+    "selectedTokenSets": {
+      "semantic/color/adressa": "enabled"
+    },
+    "group": "Color 1"
+  },
+  {
+    "id": "2349846d68e5316435863f9cc3936102a85a3704",
+    "name": "aesby",
+    "selectedTokenSets": {
+      "semantic/color/aesby": "enabled"
+    },
+    "group": "Color 1"
+  },
+  {
+    "id": "4b50debc6d88554e785bb68dcbd864a39016ec06",
+    "name": "agderposten",
+    "selectedTokenSets": {
+      "semantic/color/agderposten": "enabled"
+    },
+    "group": "Color 1"
+  },
+  {
+    "id": "106b785218bf054077ac0ebbe44d259d815b480c",
+    "name": "altaposten",
+    "selectedTokenSets": {
+      "semantic/color/altaposten": "enabled"
+    },
+    "group": "Color 2"
+  },
+  {
+    "id": "35a1a964eb84ccf24b81ba77fa52b401bc65f02c",
+    "name": "andalsnes-avis",
+    "selectedTokenSets": {
+      "semantic/color/andalsnes-avis": "enabled"
+    },
+    "group": "Color 2"
+  },
+  {
+    "id": "226ead84ddc29d6fb431c15ea44559e6186d5f84",
+    "name": "av-avis",
+    "selectedTokenSets": {
+      "semantic/color/av-avis": "enabled"
+    },
+    "group": "Color 2"
+  },
+  {
+    "id": "ad1261bea2b753e2d3ddc00bd087eae4165c0312",
+    "name": "avisa-st",
+    "selectedTokenSets": {
+      "semantic/color/avisa-st": "enabled"
+    },
+    "group": "Color 2"
+  },
+  {
+    "id": "fa1760daf5474fbf13b0364cfd81fc61f793f0bb",
+    "name": "avisafroya",
+    "selectedTokenSets": {
+      "semantic/color/avisafroya": "enabled"
+    },
+    "group": "Color 2"
+  },
+  {
+    "id": "656f0f6a1b0ac7adc3ad5f244d1a2540e4c6849d",
+    "name": "banett",
+    "selectedTokenSets": {
+      "semantic/color/banett": "enabled"
+    },
+    "group": "Color 2"
+  },
+  {
+    "id": "d6bd2199fae0abdb0a68e7993b317abc2d97f6cf",
+    "name": "bilglede",
+    "selectedTokenSets": {
+      "semantic/color/bilglede": "enabled"
+    },
+    "group": "Color 2"
+  },
+  {
+    "id": "d4fd28fae1dd1cca9a1a6137b8963603f1cf9bf3",
+    "name": "bladet",
+    "selectedTokenSets": {
+      "semantic/color/bladet": "enabled"
+    },
+    "group": "Color 2"
+  },
+  {
+    "id": "3dce5d265c217182fc98414261fb238094ca5dad",
+    "name": "bomlo-nytt",
+    "selectedTokenSets": {
+      "semantic/color/bomlo-nytt": "enabled"
+    },
+    "group": "Color 2"
+  },
+  {
+    "id": "678118550503ced68c2d513c6932d562ed99eb56",
+    "name": "bygdanytt",
+    "selectedTokenSets": {
+      "semantic/color/bygdanytt": "enabled"
+    },
+    "group": "Color 3"
+  },
+  {
+    "id": "0be582a56f0c69547b98d03fe6bea64a9fba4a19",
+    "name": "dolen",
+    "selectedTokenSets": {
+      "semantic/color/dolen": "enabled"
+    },
+    "group": "Color 3"
+  },
+  {
+    "id": "e7e374da5b7972fbf183b5b0f745a7287cadaa6e",
+    "name": "driva",
+    "selectedTokenSets": {
+      "semantic/color/driva": "enabled"
+    },
+    "group": "Color 3"
+  },
+  {
+    "id": "a0f5f8ca94d40ffe343a825c16c3c2176c98f151",
+    "name": "fitjarposten",
+    "selectedTokenSets": {
+      "semantic/color/fitjarposten": "enabled"
+    },
+    "group": "Color 3"
+  },
+  {
+    "id": "17ee7def8d4c58c6d3be56b29271dd1dd1d83b9a",
+    "name": "fjordabladet",
+    "selectedTokenSets": {
+      "semantic/color/fjordabladet": "enabled"
+    },
+    "group": "Color 3"
+  },
+  {
+    "id": "eafcc4fc6213988103ed8bb82b1f0ffdb0a1636f",
+    "name": "fjordingen",
+    "selectedTokenSets": {
+      "semantic/color/fjordingen": "enabled"
+    },
+    "group": "Color 3"
+  },
+  {
+    "id": "5e9f2d6aee871063b1840c1df5b50ba229a2ebba",
+    "name": "fjt",
+    "selectedTokenSets": {
+      "semantic/color/fjt": "enabled"
+    },
+    "group": "Color 3"
+  },
+  {
+    "id": "2da416f222d8cee22d043bd1948c0a766bcec96f",
+    "name": "fjuken",
+    "selectedTokenSets": {
+      "semantic/color/fjuken": "enabled"
+    },
+    "group": "Color 3"
+  },
+  {
+    "id": "2fdb5d6ca74c1727f549e69ce756f19f4c883647",
+    "name": "folkebladet",
+    "selectedTokenSets": {
+      "semantic/color/folkebladet": "enabled"
+    },
+    "group": "Color 3"
+  },
+  {
+    "id": "1ae3298c905ff759e0b7530abb358b88251f61d7",
+    "name": "fosna-folket",
+    "selectedTokenSets": {
+      "semantic/color/fosna-folket": "enabled"
+    },
+    "group": "Color 4"
+  },
+  {
+    "id": "60c4dce19523166406120a736dee6a0c7f7d02fd",
+    "name": "framtidinord",
+    "selectedTokenSets": {
+      "semantic/color/framtidinord": "enabled"
+    },
+    "group": "Color 4"
+  },
+  {
+    "id": "d3a5b1036c927afca58a543452d5dbd60fd21557",
+    "name": "fvn",
+    "selectedTokenSets": {
+      "semantic/color/fvn": "enabled"
+    },
+    "group": "Color 4"
+  },
+  {
+    "id": "37079a902268c42ef7776ee12042d364de7b11bb",
+    "name": "gat",
+    "selectedTokenSets": {
+      "semantic/color/gat": "enabled"
+    },
+    "group": "Color 4"
+  },
+  {
+    "id": "770ea46095d5d7933abefb847f153aef95c2c133",
+    "name": "gauldalsposten",
+    "selectedTokenSets": {
+      "semantic/color/gauldalsposten": "enabled"
+    },
+    "group": "Color 4"
+  },
+  {
+    "id": "4af17906b199ba689db52bad5e7b10c159afccf9",
+    "name": "gp",
+    "selectedTokenSets": {
+      "semantic/color/gp": "enabled"
+    },
+    "group": "Color 4"
+  },
+  {
+    "id": "cabaed1fc2c08f03134eb50f99f0d695298e2061",
+    "name": "hallingdolen",
+    "selectedTokenSets": {
+      "semantic/color/hallingdolen": "enabled"
+    },
+    "group": "Color 4"
+  },
+  {
+    "id": "8d047f66b4e0359baf3d23a9e3afcb5b6c56aaf9",
+    "name": "hitra-froya",
+    "selectedTokenSets": {
+      "semantic/color/hitra-froya": "enabled"
+    },
+    "group": "Color 4"
+  },
+  {
+    "id": "80f6b1db5d2c25e15a77836728a708218a092cbc",
+    "name": "ht",
+    "selectedTokenSets": {
+      "semantic/color/ht": "enabled"
+    },
+    "group": "Color 4"
+  },
+  {
+    "id": "603172e0ccb79adfa8439563906a0db4cae5850d",
+    "name": "innherred",
+    "selectedTokenSets": {
+      "semantic/color/innherred": "enabled"
+    },
+    "group": "Color 5"
+  },
+  {
+    "id": "95c4ee0bf97915123d71b0ea639d47d966d10411",
+    "name": "itromso",
+    "selectedTokenSets": {
+      "semantic/color/itromso": "enabled"
+    },
+    "group": "Color 5"
+  },
+  {
+    "id": "e18685300fd18d7dade4dc7a5a8c21cf17567eaf",
+    "name": "klebuposten",
+    "selectedTokenSets": {
+      "semantic/color/klebuposten": "enabled"
+    },
+    "group": "Color 5"
+  },
+  {
+    "id": "07e94f90e2ac4a8e7b20998c72aeba0ed3a3de0f",
+    "name": "kulingen",
+    "selectedTokenSets": {
+      "semantic/color/kulingen": "enabled"
+    },
+    "group": "Color 5"
+  },
+  {
+    "id": "0a1c1fca0f8be78904676148504e28c6d0e8dbc6",
+    "name": "kystogfjord",
+    "selectedTokenSets": {
+      "semantic/color/kystogfjord": "enabled"
+    },
+    "group": "Color 5"
+  },
+  {
+    "id": "4db61a5b6d32bdd686a651dcb091bd10c6d98196",
+    "name": "l-a",
+    "selectedTokenSets": {
+      "semantic/color/l-a": "enabled"
+    },
+    "group": "Color 5"
+  },
+  {
+    "id": "a65d182df8321825ba826fd1534a06b1a416ed1b",
+    "name": "lister24",
+    "selectedTokenSets": {
+      "semantic/color/lister24": "enabled"
+    },
+    "group": "Color 5"
+  },
+  {
+    "id": "d44294dabb5559d834f8f8d1c5d4fd75c165770e",
+    "name": "lp",
+    "selectedTokenSets": {
+      "semantic/color/lp": "enabled"
+    },
+    "group": "Color 5"
+  },
+  {
+    "id": "6a5eb6e7034290a9e656ca255debf7e0bbf5e7c6",
+    "name": "marsteinen",
+    "selectedTokenSets": {
+      "semantic/color/marsteinen": "enabled"
+    },
+    "group": "Color 5"
+  },
+  {
+    "id": "c86cec93f097c637d06f0b13b2707ac9a88b03a6",
+    "name": "mn24",
+    "selectedTokenSets": {
+      "semantic/color/mn24": "enabled"
+    },
+    "group": "Color 6"
+  },
+  {
+    "id": "6d9d89a9d90d2567920847d157dcd18def95826b",
+    "name": "morenytt",
+    "selectedTokenSets": {
+      "semantic/color/morenytt": "enabled"
+    },
+    "group": "Color 6"
+  },
+  {
+    "id": "edd6c89d6770ab002ab678df74d450aadfe2ad71",
+    "name": "nearadio",
+    "selectedTokenSets": {
+      "semantic/color/nearadio": "enabled"
+    },
+    "group": "Color 6"
+  },
+  {
+    "id": "fc78fdb3f5cf78a64abcdebe3b1b4dc9c5dc93fd",
+    "name": "nyss",
+    "selectedTokenSets": {
+      "semantic/color/nyss": "enabled"
+    },
+    "group": "Color 6"
+  },
+  {
+    "id": "07cb90d4b35ca058833c36826564cce4c2560a7f",
+    "name": "opp",
+    "selectedTokenSets": {
+      "semantic/color/opp": "enabled"
+    },
+    "group": "Color 6"
+  },
+  {
+    "id": "8b9109fc9f7364be5b33150d603356544f3c4e62",
+    "name": "oyposten",
+    "selectedTokenSets": {
+      "semantic/color/oyposten": "enabled"
+    },
+    "group": "Color 6"
+  },
+  {
+    "id": "eabc8cfb6adb2da2413c1b82e6788c4008682e9f",
+    "name": "porten",
+    "selectedTokenSets": {
+      "semantic/color/porten": "enabled"
+    },
+    "group": "Color 6"
+  },
+  {
+    "id": "1d3907c75c1383d275a07473d96c39b3199b5ef8",
+    "name": "randaberg24",
+    "selectedTokenSets": {
+      "semantic/color/randaberg24": "enabled"
+    },
+    "group": "Color 6"
+  },
+  {
+    "id": "c7a3b4f4f4df3bdad228ff09e0234966c24b593c",
+    "name": "rbnett",
+    "selectedTokenSets": {
+      "semantic/color/rbnett": "enabled"
+    },
+    "group": "Color 6"
+  },
+  {
+    "id": "a1551f6e47c8fffc5db7d24f9c789e8b30af007e",
+    "name": "s-n",
+    "selectedTokenSets": {
+      "semantic/color/s-n": "enabled"
+    },
+    "group": "Color 7"
+  },
+  {
+    "id": "42e1df4b2e52f44fa38a26c81aa3236d88b1284c",
+    "name": "setesdolen",
+    "selectedTokenSets": {
+      "semantic/color/setesdolen": "enabled"
+    },
+    "group": "Color 7"
+  },
+  {
+    "id": "fb71731dfe0ec970d3964518e40a1e1fd11f20ee",
+    "name": "smp",
+    "selectedTokenSets": {
+      "semantic/color/smp": "enabled"
+    },
+    "group": "Color 7"
+  },
+  {
+    "id": "09243c3511e92b6901f3ced24b1d6f9a7d0f6c4c",
+    "name": "stampen-blue",
+    "selectedTokenSets": {
+      "semantic/color/stampen-blue": "enabled"
+    },
+    "group": "Color 7"
+  },
+  {
+    "id": "4fb23a4c3e5f9e30c5f64dc9960836432f5195bf",
+    "name": "stampen-green",
+    "selectedTokenSets": {
+      "semantic/color/stampen-green": "enabled"
+    },
+    "group": "Color 7"
+  },
+  {
+    "id": "0748d6f82f6604e73aae460a902f770de99ad637",
+    "name": "steinkjer24",
+    "selectedTokenSets": {
+      "semantic/color/steinkjer24": "enabled"
+    },
+    "group": "Color 7"
+  },
+  {
+    "id": "0a38aeefc7c3b8f70e4375fafdf91609c579c738",
+    "name": "stord24",
+    "selectedTokenSets": {
+      "semantic/color/stord24": "enabled"
+    },
+    "group": "Color 7"
   }
 ]
