@@ -1,4 +1,3 @@
-
 {
   "$schema": "https://designsystemet.no/schemas/config/1.24.1.json",
   "output": ["design-tokens", "css"],
@@ -65,7 +64,28 @@
         "setesdolen": "#811900",
         "smp": "#004f9f",
         "steinkjer24": "#32586c",
-        "stord24": "#75a032"
+        "stord24": "#75a032",
+        "strilen": "#000000",
+        "sunnhordland": "#002661",
+        "tronderbladet": "#034ea2",
+        "vaganavisa": "#00628e",
+        "varden": "#201e1c",
+        "venneslatidende": "#a00f2a",
+        "vestlandsnytt": "#ec1c24",
+        "vestnytt": "#3f698d",
+        "vigga": "#ce282c",
+        "vikebladet": "#c2352e",
+        "vol": "#194c85",
+        "markposten": "#183d45"
+      },
+      "overrides": {
+        "colors": {
+          "mn24": {
+            "background-default": {
+              "light": "#fbf1ef"
+            }
+          }
+        }
       }
     }
   }

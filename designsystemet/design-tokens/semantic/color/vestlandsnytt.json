@@ -1,0 +1,66 @@
+{
+  "background-default": {
+    "$type": "color",
+    "$value": "{color.vestlandsnytt.background-default}"
+  },
+  "background-tinted": {
+    "$type": "color",
+    "$value": "{color.vestlandsnytt.background-tinted}"
+  },
+  "surface-default": {
+    "$type": "color",
+    "$value": "{color.vestlandsnytt.surface-default}"
+  },
+  "surface-tinted": {
+    "$type": "color",
+    "$value": "{color.vestlandsnytt.surface-tinted}"
+  },
+  "surface-hover": {
+    "$type": "color",
+    "$value": "{color.vestlandsnytt.surface-hover}"
+  },
+  "surface-active": {
+    "$type": "color",
+    "$value": "{color.vestlandsnytt.surface-active}"
+  },
+  "border-subtle": {
+    "$type": "color",
+    "$value": "{color.vestlandsnytt.border-subtle}"
+  },
+  "border-default": {
+    "$type": "color",
+    "$value": "{color.vestlandsnytt.border-default}"
+  },
+  "border-strong": {
+    "$type": "color",
+    "$value": "{color.vestlandsnytt.border-strong}"
+  },
+  "text-subtle": {
+    "$type": "color",
+    "$value": "{color.vestlandsnytt.text-subtle}"
+  },
+  "text-default": {
+    "$type": "color",
+    "$value": "{color.vestlandsnytt.text-default}"
+  },
+  "base-default": {
+    "$type": "color",
+    "$value": "{color.vestlandsnytt.base-default}"
+  },
+  "base-hover": {
+    "$type": "color",
+    "$value": "{color.vestlandsnytt.base-hover}"
+  },
+  "base-active": {
+    "$type": "color",
+    "$value": "{color.vestlandsnytt.base-active}"
+  },
+  "base-contrast-subtle": {
+    "$type": "color",
+    "$value": "{color.vestlandsnytt.base-contrast-subtle}"
+  },
+  "base-contrast-default": {
+    "$type": "color",
+    "$value": "{color.vestlandsnytt.base-contrast-default}"
+  }
+}

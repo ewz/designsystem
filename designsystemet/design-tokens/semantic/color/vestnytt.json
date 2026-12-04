@@ -1,0 +1,66 @@
+{
+  "background-default": {
+    "$type": "color",
+    "$value": "{color.vestnytt.background-default}"
+  },
+  "background-tinted": {
+    "$type": "color",
+    "$value": "{color.vestnytt.background-tinted}"
+  },
+  "surface-default": {
+    "$type": "color",
+    "$value": "{color.vestnytt.surface-default}"
+  },
+  "surface-tinted": {
+    "$type": "color",
+    "$value": "{color.vestnytt.surface-tinted}"
+  },
+  "surface-hover": {
+    "$type": "color",
+    "$value": "{color.vestnytt.surface-hover}"
+  },
+  "surface-active": {
+    "$type": "color",
+    "$value": "{color.vestnytt.surface-active}"
+  },
+  "border-subtle": {
+    "$type": "color",
+    "$value": "{color.vestnytt.border-subtle}"
+  },
+  "border-default": {
+    "$type": "color",
+    "$value": "{color.vestnytt.border-default}"
+  },
+  "border-strong": {
+    "$type": "color",
+    "$value": "{color.vestnytt.border-strong}"
+  },
+  "text-subtle": {
+    "$type": "color",
+    "$value": "{color.vestnytt.text-subtle}"
+  },
+  "text-default": {
+    "$type": "color",
+    "$value": "{color.vestnytt.text-default}"
+  },
+  "base-default": {
+    "$type": "color",
+    "$value": "{color.vestnytt.base-default}"
+  },
+  "base-hover": {
+    "$type": "color",
+    "$value": "{color.vestnytt.base-hover}"
+  },
+  "base-active": {
+    "$type": "color",
+    "$value": "{color.vestnytt.base-active}"
+  },
+  "base-contrast-subtle": {
+    "$type": "color",
+    "$value": "{color.vestnytt.base-contrast-subtle}"
+  },
+  "base-contrast-default": {
+    "$type": "color",
+    "$value": "{color.vestnytt.base-contrast-default}"
+  }
+}

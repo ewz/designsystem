@@ -556,6 +556,102 @@
     "group": "Color"
   },
   {
+    "id": "422d90c7f979d9a64c78c9f0a645d905bb1e4ba7",
+    "name": "strilen",
+    "selectedTokenSets": {
+      "semantic/color/strilen": "enabled"
+    },
+    "group": "Color"
+  },
+  {
+    "id": "f6191d9af84e4cd23d4153f27b1cb6cda981a1e2",
+    "name": "sunnhordland",
+    "selectedTokenSets": {
+      "semantic/color/sunnhordland": "enabled"
+    },
+    "group": "Color"
+  },
+  {
+    "id": "3a984f6f5c5612f0aeabeb657838380950443e47",
+    "name": "tronderbladet",
+    "selectedTokenSets": {
+      "semantic/color/tronderbladet": "enabled"
+    },
+    "group": "Color"
+  },
+  {
+    "id": "e3bc97146ae4119bcd14cf455bd546dbcb17b126",
+    "name": "vaganavisa",
+    "selectedTokenSets": {
+      "semantic/color/vaganavisa": "enabled"
+    },
+    "group": "Color"
+  },
+  {
+    "id": "bb51d5c2df5de54dac26ffb3963b2a34ca71ed3d",
+    "name": "varden",
+    "selectedTokenSets": {
+      "semantic/color/varden": "enabled"
+    },
+    "group": "Color"
+  },
+  {
+    "id": "902bea42c49d055749b68e14643aa0aea3a80e06",
+    "name": "venneslatidende",
+    "selectedTokenSets": {
+      "semantic/color/venneslatidende": "enabled"
+    },
+    "group": "Color"
+  },
+  {
+    "id": "f92e916d38462468de2ede0d564130c885bf1159",
+    "name": "vestlandsnytt",
+    "selectedTokenSets": {
+      "semantic/color/vestlandsnytt": "enabled"
+    },
+    "group": "Color"
+  },
+  {
+    "id": "e36049dda68a77f1467a6ce2603b323ded66798a",
+    "name": "vestnytt",
+    "selectedTokenSets": {
+      "semantic/color/vestnytt": "enabled"
+    },
+    "group": "Color"
+  },
+  {
+    "id": "a8204e3802e8408ae7bd401cfa03c67a27019808",
+    "name": "vigga",
+    "selectedTokenSets": {
+      "semantic/color/vigga": "enabled"
+    },
+    "group": "Color"
+  },
+  {
+    "id": "abaaac76c7f0ba2236a7e99e1689c9e395420bf8",
+    "name": "vikebladet",
+    "selectedTokenSets": {
+      "semantic/color/vikebladet": "enabled"
+    },
+    "group": "Color"
+  },
+  {
+    "id": "16a0fb48706cbd9445856412ef99589b85e5e03c",
+    "name": "vol",
+    "selectedTokenSets": {
+      "semantic/color/vol": "enabled"
+    },
+    "group": "Color"
+  },
+  {
+    "id": "3b19c26f5057691d7b4949dd36aef6e6c141c3ca",
+    "name": "markposten",
+    "selectedTokenSets": {
+      "semantic/color/markposten": "enabled"
+    },
+    "group": "Color"
+  },
+  {
     "id": "59bd0a3ff43b32849b319e645d4798d8a5d1e889",
     "name": "info",
     "selectedTokenSets": {

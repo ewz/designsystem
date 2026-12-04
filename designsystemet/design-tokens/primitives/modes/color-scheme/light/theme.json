@@ -2841,7 +2841,7 @@
     "mn24": {
       "1": {
         "$type": "color",
-        "$value": "#ffffff"
+        "$value": "#fbf1ef"
       },
       "2": {
         "$type": "color",
@@ -3760,6 +3760,798 @@
       "16": {
         "$type": "color",
         "$value": "#000000"
+      }
+    },
+    "strilen": {
+      "1": {
+        "$type": "color",
+        "$value": "#ffffff"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "#f3f3f3"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "#ffffff"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "#e8e8e8"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "#dadada"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "#cacaca"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "#bcbcbc"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "#797979"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "#5d5d5d"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "#5d5d5d"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "#2b2b2b"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "#000000"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "#181818"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "#282828"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "#919191"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "#ffffff"
+      }
+    },
+    "sunnhordland": {
+      "1": {
+        "$type": "color",
+        "$value": "#ffffff"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "#f2f4f7"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "#ffffff"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "#e5e9ef"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "#d4dae4"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "#c2cbd9"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "#b1bdcf"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "#637a9e"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "#425e8a"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "#425e8a"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "#032863"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "#002661"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "#173a70"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "#2e4d7e"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "#b3bed0"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "#ffffff"
+      }
+    },
+    "tronderbladet": {
+      "1": {
+        "$type": "color",
+        "$value": "#ffffff"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "#eff4f9"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "#ffffff"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "#e0eaf4"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "#cddcec"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "#b7cce4"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "#a3bedd"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "#447bba"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "#195daa"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "#195daa"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "#022b59"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "#034ea2"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "#023d7e"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "#022b5a"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "#e8eff7"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "#ffffff"
+      }
+    },
+    "vaganavisa": {
+      "1": {
+        "$type": "color",
+        "$value": "#ffffff"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "#eef5f8"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "#ffffff"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "#deebf0"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "#c8dde7"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "#b1cfdc"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "#9bc1d3"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "#3281a4"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "#02638f"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "#02638f"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "#002f44"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "#00628e"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "#004e71"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "#003b56"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "#fbfcfd"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "#ffffff"
+      }
+    },
+    "varden": {
+      "1": {
+        "$type": "color",
+        "$value": "#ffffff"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "#f4f3f3"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "#ffffff"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "#e9e8e8"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "#dadad9"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "#cacac9"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "#bcbbbb"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "#7a7877"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "#5e5d5c"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "#5e5d5c"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "#2d2b29"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "#201e1c"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "#312f2d"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "#42413f"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "#b0afae"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "#ffffff"
+      }
+    },
+    "venneslatidende": {
+      "1": {
+        "$type": "color",
+        "$value": "#ffffff"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "#faf2f3"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "#ffffff"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "#f5e5e8"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "#eed4d8"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "#e6c1c8"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "#dfafb8"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "#bd596b"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "#ac2d44"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "#ac2d44"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "#5b0818"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "#a00f2a"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "#7c0c21"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "#5c0918"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "#f7ebed"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "#ffffff"
+      }
+    },
+    "vestlandsnytt": {
+      "1": {
+        "$type": "color",
+        "$value": "#ffffff"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "#fef1f1"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "#ffffff"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "#fde2e3"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "#fbd0d1"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "#f9babd"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "#f8a6a9"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "#ec1f27"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "#b9161c"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "#b9161c"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "#5a0b0e"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "#ec1c24"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "#f1595f"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "#f47f84"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "#060101"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "#000000"
+      }
+    },
+    "vestnytt": {
+      "1": {
+        "$type": "color",
+        "$value": "#ffffff"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "#f1f4f7"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "#ffffff"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "#e3e9ee"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "#d1dbe4"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "#beccd8"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "#acbece"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "#587c9c"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "#3a6182"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "#3a6182"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "#1b2d3d"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "#3f698d"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "#335572"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "#284259"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "#e6ecf0"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "#ffffff"
+      }
+    },
+    "vigga": {
+      "1": {
+        "$type": "color",
+        "$value": "#ffffff"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "#fcf1f1"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "#ffffff"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "#f9e4e4"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "#f5d2d3"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "#f0bebf"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "#ecabad"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "#d5464a"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "#b42326"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "#b42326"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "#571113"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "#ce282c"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "#aa2124"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "#871a1d"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "#fbeff0"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "#ffffff"
+      }
+    },
+    "vikebladet": {
+      "1": {
+        "$type": "color",
+        "$value": "#ffffff"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "#fbf1f1"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "#ffffff"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "#f7e4e3"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "#f2d3d1"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "#ecc0bd"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "#e6aeab"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "#ca514b"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "#ac2f29"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "#ac2f29"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "#521614"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "#c2352e"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "#9f2c26"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "#7d221e"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "#f9ecec"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "#ffffff"
+      }
+    },
+    "vol": {
+      "1": {
+        "$type": "color",
+        "$value": "#ffffff"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "#f1f4f7"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "#ffffff"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "#e3e9f0"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "#d1dbe7"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "#bdccdc"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "#abbed2"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "#567ba5"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "#325f92"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "#325f92"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "#0f2c4d"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "#194c85"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "#133a65"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "#0d2947"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "#e2e9f0"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "#ffffff"
+      }
+    },
+    "markposten": {
+      "1": {
+        "$type": "color",
+        "$value": "#ffffff"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "#f2f4f4"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "#ffffff"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "#e5e9ea"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "#d4dbdd"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "#c2ccce"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "#b1bec1"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "#647d82"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "#446269"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "#446269"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "#132f35"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "#183d45"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "#2e4f56"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "#446268"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "#c9d2d4"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "#ffffff"
       }
     },
     "info": {

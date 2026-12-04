@@ -3762,6 +3762,798 @@
         "$value": "{theme.stord24.16}"
       }
     },
+    "strilen": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.strilen.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.strilen.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.strilen.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.strilen.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.strilen.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.strilen.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.strilen.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.strilen.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.strilen.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.strilen.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.strilen.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.strilen.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.strilen.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.strilen.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.strilen.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.strilen.16}"
+      }
+    },
+    "sunnhordland": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.sunnhordland.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.sunnhordland.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.sunnhordland.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.sunnhordland.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.sunnhordland.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.sunnhordland.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.sunnhordland.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.sunnhordland.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.sunnhordland.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.sunnhordland.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.sunnhordland.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.sunnhordland.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.sunnhordland.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.sunnhordland.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.sunnhordland.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.sunnhordland.16}"
+      }
+    },
+    "tronderbladet": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.tronderbladet.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.tronderbladet.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.tronderbladet.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.tronderbladet.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.tronderbladet.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.tronderbladet.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.tronderbladet.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.tronderbladet.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.tronderbladet.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.tronderbladet.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.tronderbladet.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.tronderbladet.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.tronderbladet.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.tronderbladet.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.tronderbladet.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.tronderbladet.16}"
+      }
+    },
+    "vaganavisa": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.vaganavisa.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.vaganavisa.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.vaganavisa.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.vaganavisa.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.vaganavisa.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.vaganavisa.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.vaganavisa.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.vaganavisa.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.vaganavisa.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.vaganavisa.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.vaganavisa.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.vaganavisa.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.vaganavisa.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.vaganavisa.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.vaganavisa.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.vaganavisa.16}"
+      }
+    },
+    "varden": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.varden.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.varden.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.varden.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.varden.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.varden.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.varden.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.varden.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.varden.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.varden.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.varden.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.varden.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.varden.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.varden.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.varden.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.varden.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.varden.16}"
+      }
+    },
+    "venneslatidende": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.venneslatidende.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.venneslatidende.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.venneslatidende.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.venneslatidende.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.venneslatidende.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.venneslatidende.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.venneslatidende.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.venneslatidende.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.venneslatidende.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.venneslatidende.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.venneslatidende.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.venneslatidende.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.venneslatidende.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.venneslatidende.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.venneslatidende.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.venneslatidende.16}"
+      }
+    },
+    "vestlandsnytt": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.vestlandsnytt.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.vestlandsnytt.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.vestlandsnytt.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.vestlandsnytt.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.vestlandsnytt.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.vestlandsnytt.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.vestlandsnytt.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.vestlandsnytt.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.vestlandsnytt.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.vestlandsnytt.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.vestlandsnytt.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.vestlandsnytt.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.vestlandsnytt.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.vestlandsnytt.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.vestlandsnytt.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.vestlandsnytt.16}"
+      }
+    },
+    "vestnytt": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.vestnytt.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.vestnytt.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.vestnytt.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.vestnytt.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.vestnytt.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.vestnytt.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.vestnytt.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.vestnytt.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.vestnytt.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.vestnytt.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.vestnytt.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.vestnytt.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.vestnytt.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.vestnytt.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.vestnytt.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.vestnytt.16}"
+      }
+    },
+    "vigga": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.vigga.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.vigga.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.vigga.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.vigga.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.vigga.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.vigga.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.vigga.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.vigga.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.vigga.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.vigga.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.vigga.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.vigga.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.vigga.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.vigga.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.vigga.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.vigga.16}"
+      }
+    },
+    "vikebladet": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.vikebladet.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.vikebladet.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.vikebladet.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.vikebladet.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.vikebladet.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.vikebladet.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.vikebladet.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.vikebladet.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.vikebladet.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.vikebladet.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.vikebladet.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.vikebladet.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.vikebladet.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.vikebladet.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.vikebladet.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.vikebladet.16}"
+      }
+    },
+    "vol": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.vol.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.vol.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.vol.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.vol.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.vol.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.vol.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.vol.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.vol.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.vol.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.vol.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.vol.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.vol.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.vol.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.vol.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.vol.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.vol.16}"
+      }
+    },
+    "markposten": {
+      "1": {
+        "$type": "color",
+        "$value": "{theme.markposten.1}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{theme.markposten.2}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{theme.markposten.3}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{theme.markposten.4}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{theme.markposten.5}"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "{theme.markposten.6}"
+      },
+      "7": {
+        "$type": "color",
+        "$value": "{theme.markposten.7}"
+      },
+      "8": {
+        "$type": "color",
+        "$value": "{theme.markposten.8}"
+      },
+      "9": {
+        "$type": "color",
+        "$value": "{theme.markposten.9}"
+      },
+      "10": {
+        "$type": "color",
+        "$value": "{theme.markposten.10}"
+      },
+      "11": {
+        "$type": "color",
+        "$value": "{theme.markposten.11}"
+      },
+      "12": {
+        "$type": "color",
+        "$value": "{theme.markposten.12}"
+      },
+      "13": {
+        "$type": "color",
+        "$value": "{theme.markposten.13}"
+      },
+      "14": {
+        "$type": "color",
+        "$value": "{theme.markposten.14}"
+      },
+      "15": {
+        "$type": "color",
+        "$value": "{theme.markposten.15}"
+      },
+      "16": {
+        "$type": "color",
+        "$value": "{theme.markposten.16}"
+      }
+    },
     "info": {
       "1": {
         "$type": "color",
