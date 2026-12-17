@@ -1,5 +1,6 @@
+
 {
-  "$schema": "https://designsystemet.no/schemas/config/1.24.1.json",
+  "$schema": "https://designsystemet.no/schemas/config/1.25.0.json",
   "output": ["design-tokens", "css"],
   "themes": {
     "theme": {
@@ -80,9 +81,350 @@
       },
       "overrides": {
         "colors": {
+          "default": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "gp": {
+            "base-default": {
+              "light": "#0A1318"
+            },
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "adressa": {
+            "text-default": {
+              "light": "#101010"
+            }
+          },
+          "fvn": {
+            "text-default": {
+              "light": "#232323"
+            }
+          },
+          "stampen-blue": {
+            "text-default": {
+              "light": "#1E2D37"
+            }
+          },
+          "stampen-green": {
+            "text-default": {
+              "light": "#1E2D37"
+            }
+          },
+          "aesby": {
+            "text-default": {
+              "light": "#000"
+            }
+          },
+          "agderposten": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "altaposten": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "andalsnes-avis": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "av-avis": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "avisa-st": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "avisafroya": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "banett": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "bilglede": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "bladet": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "bomlo-nytt": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "bygdanytt": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "dolen": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "driva": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "fitjarposten": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "fjordabladet": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "fjordingen": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "fjt": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "fjuken": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "folkebladet": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "fosna-folket": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "framtidinord": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "gat": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "gauldalsposten": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "hallingdolen": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "hitra-froya": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "ht": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "innherred": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "itromso": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "klebuposten": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "kulingen": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "kystogfjord": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "l-a": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "lister24": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "lp": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "marsteinen": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
           "mn24": {
             "background-default": {
               "light": "#fbf1ef"
+            },
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "morenytt": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "nearadio": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "nyss": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "opp": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "oyposten": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "porten": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "randaberg24": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "rbnett": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "s-n": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "setesdolen": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "smp": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "steinkjer24": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "stord24": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "strilen": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "sunnhordland": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "tronderbladet": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "vaganavisa": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "varden": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "venneslatidende": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "vestlandsnytt": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "vestnytt": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "vigga": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "vikebladet": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "vol": {
+            "text-default": {
+              "light": "#2a2a2a"
+            }
+          },
+          "markposten": {
+            "text-default": {
+              "light": "#2a2a2a"
             }
           }
         }
