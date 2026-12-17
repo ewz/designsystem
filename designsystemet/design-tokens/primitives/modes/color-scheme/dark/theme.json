@@ -1851,63 +1851,63 @@
     "framtidinord": {
       "1": {
         "$type": "color",
-        "$value": "#111823"
+        "$value": "#0d1925"
       },
       "2": {
         "$type": "color",
-        "$value": "#17202e"
+        "$value": "#112130"
       },
       "3": {
         "$type": "color",
-        "$value": "#1d283a"
+        "$value": "#16293d"
       },
       "4": {
         "$type": "color",
-        "$value": "#212e43"
+        "$value": "#192f46"
       },
       "5": {
         "$type": "color",
-        "$value": "#26364e"
+        "$value": "#1d3751"
       },
       "6": {
         "$type": "color",
-        "$value": "#304462"
+        "$value": "#254566"
       },
       "7": {
         "$type": "color",
-        "$value": "#3e516e"
+        "$value": "#325273"
       },
       "8": {
         "$type": "color",
-        "$value": "#758297"
+        "$value": "#6d849b"
       },
       "9": {
         "$type": "color",
-        "$value": "#9fa9b7"
+        "$value": "#9aaaba"
       },
       "10": {
         "$type": "color",
-        "$value": "#9fa9b7"
+        "$value": "#9aaaba"
       },
       "11": {
         "$type": "color",
-        "$value": "#eaecef"
+        "$value": "#e9edf0"
       },
       "12": {
         "$type": "color",
-        "$value": "#9facc0"
+        "$value": "#95aec4"
       },
       "13": {
         "$type": "color",
-        "$value": "#8797b0"
+        "$value": "#7899b5"
       },
       "14": {
         "$type": "color",
-        "$value": "#6f82a0"
+        "$value": "#5e85a7"
       },
       "15": {
         "$type": "color",
-        "$value": "#191b1e"
+        "$value": "#181c1f"
       },
       "16": {
         "$type": "color",
